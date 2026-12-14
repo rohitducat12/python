@@ -1,0 +1,1 @@
+14:09:22	 From Navneet Singh : my_string = "Hello world"
